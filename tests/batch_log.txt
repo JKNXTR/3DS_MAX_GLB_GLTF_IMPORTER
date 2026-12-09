@@ -1,0 +1,6 @@
+Step 1: entryClass = dotNetClass:JK_glTF_Importer.PluginEntry
+VERIFY_RUN_IMPORT_RESULT: 1
+VERIFY_NODE_EXISTS: true
+VERIFY_VERTS: 3 FACES: 1 MTL: TestPBR:
+CoronaPhysicalMtl
+VERIFY_POS_0: [0,0,0] POS_30: [0,0,78.7402]

@@ -1,0 +1,8 @@
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\obj\Release\net48\JK_glTF_Importer.csproj.AssemblyReference.cache
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\obj\Release\net48\src\ImportDialog.baml
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\obj\Release\net48\src\ImportDialog.g.cs
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\obj\Release\net48\JK_glTF_Importer_MarkupCompile.cache
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\obj\Release\net48\JK_glTF_Importer.g.resources
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\obj\Release\net48\JK_glTF_Importer.csproj.CoreCompileInputs.cache
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\bin\Release\net48\JK_glTF_Importer.dll
+y:\_AI_TOOLS\JK_Glb_3DS_MAX\obj\Release\net48\JK_glTF_Importer.dll

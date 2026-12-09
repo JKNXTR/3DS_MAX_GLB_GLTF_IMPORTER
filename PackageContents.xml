@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+  SchemaVersion="1.0"
+  AutodeskProduct="3ds Max"
+  ProductType="Application"
+  Name="JK glTF 2.0 Importer"
+  Description="Full-featured glTF 2.0 (GLB/GLTF) Scene Importer for 3ds Max 2022+"
+  AppVersion="1.0.0"
+  FriendlyVersion="1.0.0"
+  Author="JK Tools"
+  ProductCode="{B8A2E914-7D4C-4F1A-9E3B-6C5A1D8F2022}"
+  UpgradeCode="{C9F3D025-8E5D-4A2B-AF4C-7D6B2E9A2022}">
+  <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2022" SeriesMax="2024" />
+  <CompanyDetails Name="JK Tools" />
+  <Components Description="post-start-up scripts parts">
+    <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2022" SeriesMax="2024" />
+    <ComponentEntry ModuleName="./Contents/scripts/JK_glTF_Importer_Startup.ms" />
+  </Components>
+</ApplicationPackage>
